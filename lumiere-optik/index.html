@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUMIÈRE OPTİK | Zamansız Gözlük Çerçeveleri</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#" class="logo">LUMIÈRE <span>OPTİK</span></a>
+            <nav class="nav-links">
+                <a href="#koleksiyon">Koleksiyon</a>
+                <a href="#yuz-tipi">Yüz Tipi Rehberi</a>
+                <a href="#hakkimizda">Hikayemiz</a>
+            </nav>
+            <a href="#koleksiyon" class="btn-outline-sm">Keşfet</a>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="eyebrow">2026 Yeni Sezon</span>
+                <h1>Bakışlarınıza Zarafet Katan <em>Minimalist</em> Çerçeveler</h1>
+                <p>İtalyan el yapımı asetat ve ultra hafif saf titanyumdan üretilen zamansız tasarımlarla tarzınızı yansıtın.</p>
+                <div class="hero-actions">
+                    <a href="#koleksiyon" class="btn-primary">Koleksiyonu İncele</a>
+                    <a href="#yuz-tipi" class="btn-text">Yüz Tipine Göre Bul →</a>
+                </div>
+            </div>
+            <div class="hero-image-box">
+                <img src="https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=900&q=80" alt="Lumière Optik Gözlük Çerçevesi">
+            </div>
+        </div>
+    </section>
+
+    <!-- Koleksiyon -->
+    <section id="koleksiyon" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Seçkin Tasarımlar</span>
+                <h2>Koleksiyonumuz</h2>
+                <div class="filter-bar">
+                    <button type="button" class="filter-btn active" data-filter="tumu">Tümü</button>
+                    <button type="button" class="filter-btn" data-filter="optik">Optik</button>
+                    <button type="button" class="filter-btn" data-filter="gunes">Güneş Gözlüğü</button>
+                    <button type="button" class="filter-btn" data-filter="mavi-isik">Mavi Işık Korumalı</button>
+                </div>
+            </div>
+            <div id="product-grid" class="product-grid"></div>
+        </div>
+    </section>
+
+    <!-- Yüz Tipi Rehberi -->
+    <section id="yuz-tipi" class="section section-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="eyebrow">Kişisel Stil Danışmanı</span>
+                <h2>Yüz Tipinize Göre Çerçeve Önerici</h2>
+                <p class="section-sub">Yüz şeklinizi seçin, hatlarınızı en iyi dengeleyen çerçeve formlarını keşfedin.</p>
+            </div>
+            <div class="face-shape-wrap">
+                <div class="face-shape-buttons">
+                    <button type="button" class="face-shape-btn" data-shape="yuvarlak">Yuvarlak</button>
+                    <button type="button" class="face-shape-btn" data-shape="kare">Kare</button>
+                    <button type="button" class="face-shape-btn" data-shape="oval">Oval</button>
+                    <button type="button" class="face-shape-btn" data-shape="kalp">Kalp</button>
+                </div>
+                <div id="recommendation-result" class="recommendation-card">
+                    <h4>Bir yüz tipi seçin</h4>
+                    <p>Yukarıdaki seçeneklerden size en yakın olan yüz şekline tıklayarak uzman önerilerimizi görebilirsiniz.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Hikayemiz -->
+    <section id="hakkimizda" class="section">
+        <div class="container about-grid">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1591076482161-42ce6da69f67?auto=format&fit=crop&w=800&q=80" alt="El yapımı gözlük işçiliği">
+            </div>
+            <div class="about-content">
+                <span class="eyebrow">Zanaat &amp; Konfor</span>
+                <h2>Her Ayrıntıda Kusursuz Denge</h2>
+                <p>LUMIÈRE OPTİK olarak, gözlüğün yalnızca bir ihtiyaç değil, kişisel ifadenin en güçlü parçalarından biri olduğuna inanıyoruz. Tüm çerçevelerimiz alerji yapmayan premium asetat ve hafif titanyum alaşımlarla uzun saatler konfor sunacak şekilde tasarlanır.</p>
+                <div class="stats-row">
+                    <div><strong>%100</strong><span>UV400 Koruma</span></div>
+                    <div><strong>14 gr</strong><span>Ortalama Ağırlık</span></div>
+                    <div><strong>2 Yıl</strong><span>Çerçeve Garantisi</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="logo">LUMIÈRE <span>OPTİK</span></div>
+            <p>© 2026 Lumière Optik. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+
+    <!-- Ürün Detay Modalı -->
+    <div id="product-modal" class="modal-overlay">
+        <div class="modal-card">
+            <button type="button" id="close-modal" class="modal-close" aria-label="Kapat">×</button>
+            <div class="modal-grid">
+                <div class="modal-image-wrap">
+                    <img id="modal-img" src="" alt="Ürün Görseli">
+                </div>
+                <div class="modal-info">
+                    <span id="modal-material" class="product-badge static-badge"></span>
+                    <h3 id="modal-title"></h3>
+                    <p class="modal-meta">Form: <strong id="modal-shape"></strong></p>
+                    <p id="modal-desc" class="modal-desc"></p>
+                    <div class="modal-colors-wrap">
+                        <span>Mevcut Renkler:</span>
+                        <div id="modal-colors" class="color-dots"></div>
+                    </div>
+                    <div class="modal-footer">
+                        <span id="modal-price" class="modal-price"></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="scripts/script.js" defer></script>
+</body>
+</html>
